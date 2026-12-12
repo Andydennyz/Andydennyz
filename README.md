@@ -1,420 +1,567 @@
-<!--
-  ANDY DENNIS — GITHUB PROFILE README
-  GitHub: Andydennyz
--->
+\<!--   ANDY DENNIS — VISUAL GITHUB PROFILE   GitHub: Andydennyz -->
 
-<div align="center">
+\<div align="center">
 
-# 👋 Hey, I'm Andy Dennis!
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=ANDY%20DENNIS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Systems%20%7C%20Building%20Software%20%7C%20Exploring%20Technology&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=ANDY%20DENNIS\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Engineering%20Systems%20%7C%20Building%20Software%20%7C%20Exploring%20Technology\&descAlignY=60\&descSize=15)" width="100%"/>
 
-### Full-Stack Developer • System Architect • Network Engineer • Cybersecurity Enthusiast
+### 👋 Full-Stack Developer | System Architect | Network Engineer | Cybersecurity Enthusiast
 
 **Architecting systems. Building software. Connecting technology. Exploring what's possible.**
 
-<p>
-  <a href="https://github.com/Andydennyz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  </a>
-  <a href="https://react.dev/">
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  </a>
-  <a href="https://nodejs.org/">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  </a>
-  <a href="https://laravel.com/">
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  </a>
-  <a href="https://www.linux.org/">
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  </a>
-</p>
+\<br/>
 
-</div>
+\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
+\<img src="[https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+\<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)">
+\<img src="[https://img.shields.io/badge/TypeScript-Expertise-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Expertise-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/>
+\</a>
+\<a href="[https://react.dev/](https://react.dev/)">
+\<img src="[https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)"/>
+\</a>
+\<a href="[https://nodejs.org/](https://nodejs.org/)">
+\<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.docker.com/](https://www.docker.com/)">
+\<img src="[https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linux.org/](https://www.linux.org/)">
+\<img src="[https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=Andydennyz&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Andydennyz\&label=PROFILE%20VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile views"/>
+
+\</div>
 
 ---
 
-## 🧑‍💻 About Me
+# 🧑‍💻 ABOUT ME
+
+\<table>
+\<tr>
+\<td width="60%" valign="top">
+
+### 🧠 Who Am I?
 
 I'm **Andy Dennis**, a software engineer, system architecture enthusiast, and technology explorer passionate about designing, building, and understanding complex technical systems.
 
-My interests span the entire software development lifecycle, from crafting intuitive user interfaces and engineering backend services to designing application architectures, managing data, configuring networks, and exploring cybersecurity.
+I work across the software development lifecycle, from intuitive interfaces and backend services to application architecture, databases, networking, infrastructure and cybersecurity.
 
-I enjoy transforming ideas into functional, scalable solutions while continuously expanding my technical knowledge across software engineering, infrastructure, automation, and financial technology.
+I enjoy transforming ideas into functional, scalable solutions.
 
-For me, engineering goes beyond making things work. It's about understanding how components interact, making thoughtful architectural decisions, solving complex problems, and building systems that can evolve.
+> Engineering isn't just about making things work. It's about understanding how systems interact and building solutions that can evolve.
 
-### 🎯 What I Do
+\</td>
+\<td width="40%" align="center" valign="middle">
 
-* 💻 **Full-Stack Development:** Building complete web applications, from responsive interfaces to backend services, APIs, and data layers.
-* 🏗️ **System Architecture:** Exploring system design, application architecture, integrations, scalability, and maintainable software structures.
-* ⚙️ **Backend Engineering:** Working with server-side technologies, APIs, authentication, business logic, and application integrations.
-* 🎨 **Frontend Engineering:** Developing interactive user experiences with modern JavaScript frameworks and web technologies.
-* 🗄️ **Database Engineering:** Exploring relational databases, data modeling, queries, and application data management.
-* 🌐 **Network Engineering:** Internet installation, network configuration, connectivity solutions, and infrastructure.
-* 🐧 **Linux & Systems:** Working with Linux environments, command-line tools, and system administration.
-* 🔐 **Cybersecurity:** Exploring ethical hacking, security tools, vulnerabilities, and authorized security testing.
-* 📈 **Algorithmic Trading:** Exploring automated trading, market analysis, trading strategies, and financial technology.
-* 🧪 **Research & Innovation:** Experimenting with ideas, investigating technical concepts, and exploring unconventional approaches to problem-solving.
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,laravel,postgres,docker,linux,git&perline=4](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,laravel,postgres,docker,linux,git\&perline=4)" width="100%"/>
 
-> *I don't just build applications. I explore the systems, architecture, and engineering principles that make them possible.*
+\<br/>\<br/>
+
+**THINK • DESIGN • ENGINEER • INNOVATE**
+
+\</td>
+\</tr>
+\</table>
+
+## 🎯 WHAT I DO
+
+\<div align="center">
+
+| 💻 SOFTWARE ENGINEERING |  🏗️ SYSTEM ARCHITECTURE |
+| :---------------------: | :----------------------: |
+|  Full-Stack Development |       System Design      |
+|   Frontend Engineering  | Application Architecture |
+|   Backend Engineering   |        Scalability       |
+|     API Development     |    Service Integration   |
+
+| 🌐 NETWORK ENGINEERING |    🔐 CYBERSECURITY    |
+| :--------------------: | :--------------------: |
+|  Internet Installation |     Ethical Hacking    |
+|  Network Configuration |   Penetration Testing  |
+|     Infrastructure     | Vulnerability Research |
+| Connectivity Solutions |    Security Testing    |
+
+| 🗄️ DATABASE ENGINEERING | 📈 FINANCIAL TECHNOLOGY |
+| :----------------------: | :---------------------: |
+|      Database Design     |   Algorithmic Trading   |
+|       Data Modeling      |           MQL5          |
+|        PostgreSQL        |     Market Analysis     |
+|      Data Management     |   Automated Strategies  |
+
+| 🧪 RESEARCH & INNOVATION |    🐧 LINUX & SYSTEMS    |
+| :----------------------: | :----------------------: |
+|    Technical Research    |   Linux Administration   |
+|      Experimentation     | Command-Line Engineering |
+|      Problem Solving     |    System Exploration    |
+|        Innovation        |        Automation        |
+
+\</div>
 
 ---
 
-## 🛠️ Technology Stack
+# 🛠️ TECHNOLOGY STACK
 
-### 🎨 Frontend Development
+### 🎨 Frontend Engineering
 
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML5"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS3"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" title="TypeScript">
-    <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript"/>
-  </a>
-  <a href="https://react.dev/" title="React">
-    <img src="https://skillicons.dev/icons?i=react" alt="React"/>
-  </a>
-  <a href="https://vite.dev/" title="Vite">
-    <img src="https://skillicons.dev/icons?i=vite" alt="Vite"/>
-  </a>
-</p>
+\<div align="center">
 
-* [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML) and [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)
-* [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ES6+)
-* [TypeScript](https://www.typescriptlang.org/)
-* [React](https://react.dev/)
-* [Vite](https://vite.dev/)
-* Responsive web design
-* Interactive user interfaces
-* Component-based architecture
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,vite)" />
 
-### ⚙️ Backend Development
+\<br/>
 
-<p>
-  <a href="https://nodejs.org/" title="Node.js">
-    <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js"/>
-  </a>
-  <a href="https://expressjs.com/" title="Express.js">
-    <img src="https://skillicons.dev/icons?i=express" alt="Express.js"/>
-  </a>
-  <a href="https://laravel.com/" title="Laravel">
-    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel"/>
-  </a>
-  <a href="https://www.php.net/" title="PHP">
-    <img src="https://skillicons.dev/icons?i=php" alt="PHP"/>
-  </a>
-</p>
+\<img src="[https://img.shields.io/badge/Responsive_Design-333333?style=flat-square&logo=css3&logoColor=1572B6](https://img.shields.io/badge/Responsive_Design-333333?style=flat-square\&logo=css3\&logoColor=1572B6)"/>
+\<img src="[https://img.shields.io/badge/Component_Architecture-333333?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Component_Architecture-333333?style=flat-square\&logo=react\&logoColor=61DAFB)"/>
+\<img src="[https://img.shields.io/badge/Interactive_UI-333333?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/Interactive_UI-333333?style=flat-square\&logo=javascript\&logoColor=F7DF1E)"/>
 
-* [Node.js](https://nodejs.org/)
-* [Express.js](https://expressjs.com/)
-* [Laravel](https://laravel.com/)
-* [REST API development](https://developer.mozilla.org/en-US/docs/Glossary/REST)
-* Server-side application logic
-* Authentication and authorization
-* API integrations
-* Webhooks and callback handling
-* Backend architecture and service integration
+\</div>
+
+### ⚙️ Backend Engineering
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,laravel](https://skillicons.dev/icons?i=nodejs,express,php,laravel)" />
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/REST_APIs-333333?style=flat-square&logo=fastapi&logoColor=009688](https://img.shields.io/badge/REST_APIs-333333?style=flat-square\&logo=fastapi\&logoColor=009688)"/>
+\<img src="[https://img.shields.io/badge/Authentication-333333?style=flat-square&logo=auth0&logoColor=EB5424](https://img.shields.io/badge/Authentication-333333?style=flat-square\&logo=auth0\&logoColor=EB5424)"/>
+\<img src="[https://img.shields.io/badge/Webhooks-333333?style=flat-square&logo=webhooks&logoColor=white](https://img.shields.io/badge/Webhooks-333333?style=flat-square\&logo=webhooks\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Backend_Architecture-333333?style=flat-square&logo=serverless&logoColor=white](https://img.shields.io/badge/Backend_Architecture-333333?style=flat-square\&logo=serverless\&logoColor=white)"/>
+
+\</div>
 
 ### 🗄️ Databases & Backend Platforms
 
-<p>
-  <a href="https://www.postgresql.org/" title="PostgreSQL">
-    <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"/>
-  </a>
-  <a href="https://supabase.com/" title="Supabase">
-    <img src="https://skillicons.dev/icons?i=supabase" alt="Supabase"/>
-  </a>
-  <a href="https://firebase.google.com/" title="Firebase">
-    <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase"/>
-  </a>
-  <a href="https://www.convex.dev/" title="Convex">
-    <img src="https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logoColor=white" alt="Convex"/>
-  </a>
-</p>
+\<div align="center">
 
-* [PostgreSQL](https://www.postgresql.org/)
-* [Convex](https://www.convex.dev/)
-* Relational data modeling
-* Database queries and management
-* Application data synchronization
-* Backend-as-a-Service architectures
-* Data-driven application development
+\<img src="[https://skillicons.dev/icons?i=postgres,supabase,firebase](https://skillicons.dev/icons?i=postgres,supabase,firebase)" />
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/Convex-EE342F?style=flat-square&logoColor=white](https://img.shields.io/badge/Convex-EE342F?style=flat-square\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Relational_Databases-336791?style=flat-square](https://img.shields.io/badge/Relational_Databases-336791?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Data_Modeling-333333?style=flat-square](https://img.shields.io/badge/Data_Modeling-333333?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Backend_as_a_Service-333333?style=flat-square](https://img.shields.io/badge/Backend_as_a_Service-333333?style=flat-square)"/>
+
+\</div>
 
 ### 🏗️ System Architecture & Engineering
 
-My system design interests include:
+\<div align="center">
 
-* Full-stack application architecture.
-* Modular and component-based design.
-* Frontend and backend integration.
-* API design and service communication.
-* Database schema design and data relationships.
-* Authentication and authorization flows.
-* Payment processing and transaction workflows.
-* Event-driven integrations, webhooks, and callbacks.
-* Scalability, maintainability, and separation of concerns.
-* Deployment workflows and environment configuration.
+|     🏛️ ARCHITECTURE    |         🔄 INTEGRATION         |
+| :---------------------: | :----------------------------: |
+| Full-Stack Architecture | Frontend & Backend Integration |
+|      Modular Design     |        API Communication       |
+|  Component-Based Design |      Webhooks & Callbacks      |
+|  Separation of Concerns |       Service Integration      |
 
-I enjoy understanding how individual components fit together to form reliable, maintainable systems.
+|   🗃️ DATA & SECURITY  |       ⚡ SCALABILITY       |
+| :--------------------: | :-----------------------: |
+| Database Schema Design |      Maintainability      |
+|   Data Relationships   |   Scalable Applications   |
+|     Authentication     |    Deployment Workflows   |
+|      Authorization     | Environment Configuration |
 
-### 🌐 Networking & Infrastructure
-
-<p>
-  <a href="https://www.linux.org/" title="Linux">
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" title="Bash">
-    <img src="https://skillicons.dev/icons?i=bash" alt="Bash"/>
-  </a>
-  <a href="https://www.docker.com/" title="Docker">
-    <img src="https://skillicons.dev/icons?i=docker" alt="Docker"/>
-  </a>
-  <a href="https://git-scm.com/" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git"/>
-  </a>
-  <a href="https://github.com/" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
-  </a>
-  <a href="https://code.visualstudio.com/" title="Visual Studio Code">
-    <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code"/>
-  </a>
-</p>
-
-My networking and infrastructure interests include:
-
-* Internet installation and configuration.
-* Network troubleshooting and connectivity.
-* Network infrastructure and communication.
-* Linux-based networking environments.
-* Command-line tools and system administration.
-* Understanding infrastructure requirements for web applications.
-* Exploring ISP technologies, bandwidth, and network services.
-
-### 🔐 Linux & Cybersecurity
-
-<p>
-  <a href="https://www.kali.org/" title="Kali Linux">
-    <img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux"/>
-  </a>
-  <a href="https://ubuntu.com/" title="Ubuntu">
-    <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu"/>
-  </a>
-  <a href="https://www.debian.org/" title="Debian">
-    <img src="https://skillicons.dev/icons?i=debian" alt="Debian"/>
-  </a>
-  <a href="https://www.linux.org/" title="Linux">
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" title="Bash">
-    <img src="https://skillicons.dev/icons?i=bash" alt="Bash"/>
-  </a>
-</p>
-
-I enjoy exploring Linux systems, command-line utilities, security tools, and the underlying principles of computer networks and operating systems.
-
-My cybersecurity interests include:
-
-* Ethical hacking and authorized penetration testing.
-* Linux-based security environments.
-* Network security concepts.
-* Understanding vulnerabilities and defensive techniques.
-* Security testing in controlled lab environments.
-* Learning how systems can be secured and made more resilient.
-
-### 📈 Algorithmic Trading & Financial Technology
-
-<p>
-  <a href="https://www.mql5.com/" title="MQL5">
-    <img src="https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge&logoColor=white" alt="MQL5"/>
-  </a>
-  <a href="https://www.metatrader5.com/" title="MetaTrader 5">
-    <img src="https://img.shields.io/badge/MetaTrader_5-0078D4?style=for-the-badge&logoColor=white" alt="MetaTrader 5"/>
-  </a>
-</p>
-
-I'm interested in the intersection of programming, quantitative analysis, and financial markets.
-
-Areas I explore include:
-
-* [MQL5](https://www.mql5.com/) and automated trading concepts.
-* Trading strategy development.
-* Market structure and price action.
-* Support and resistance analysis.
-* Break of Structure (BOS) and Change of Character (CHoCH).
-* Liquidity concepts and Fair Value Gaps (FVGs).
-* Data-driven market analysis.
-* The relationship between algorithms, trading rules, and market behavior.
-
-My goal is to deepen my understanding of systematic trading and how software can be used to research, evaluate, and implement trading strategies.
+\</div>
 
 ---
 
-## 🚀 Projects & Engineering Interests
+# 🌐 NETWORKING & INFRASTRUCTURE
 
-I enjoy building practical applications and exploring projects that combine software development, infrastructure, and problem-solving.
+\<div align="center">
 
-| Domain                      | Focus                                                                      |
-| --------------------------- | -------------------------------------------------------------------------- |
-| 🌍 Full-Stack Development   | Building complete applications with frontend, backend, APIs, and databases |
-| 🎨 Frontend Engineering     | Responsive interfaces, interactive components, and modern UI experiences   |
-| ⚙️ Backend Engineering      | APIs, business logic, authentication, and service integrations             |
-| 🏗️ System Architecture     | Application design, system components, data flow, and maintainability      |
-| 🛍️ E-commerce Systems      | Online stores, checkout workflows, order management, and payments          |
-| 💳 Payment Integration      | Payment gateways, transaction processing, webhooks, and callbacks          |
-| 🗄️ Database Systems        | PostgreSQL, Convex, data modeling, and application persistence             |
-| 🌐 Networking               | Connectivity, infrastructure, network configuration, and troubleshooting   |
-| 🐧 Linux Engineering        | Linux environments, command-line workflows, and system tools               |
-| 🔐 Cybersecurity            | Ethical hacking, security research, and authorized testing                 |
-| 📊 Algorithmic Trading      | MQL5, automated strategies, and data-driven analysis                       |
-| 🧠 Experimental Engineering | Exploring new ideas, technologies, and unconventional solutions            |
+\<img src="[https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode](https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/Internet_Installation-0A66C2?style=for-the-badge&logo=internetexplorer&logoColor=white](https://img.shields.io/badge/Internet_Installation-0A66C2?style=for-the-badge\&logo=internetexplorer\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Network_Configuration-333333?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Network_Configuration-333333?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Connectivity-333333?style=for-the-badge&logo=cloudflare&logoColor=F38020](https://img.shields.io/badge/Connectivity-333333?style=for-the-badge\&logo=cloudflare\&logoColor=F38020)"/>
+\<img src="[https://img.shields.io/badge/Infrastructure-333333?style=for-the-badge&logo=serverfault&logoColor=white](https://img.shields.io/badge/Infrastructure-333333?style=for-the-badge\&logo=serverfault\&logoColor=white)"/>
+
+\</div>
+
+### Areas of Interest
+
+- 🌐 Internet installation and configuration.
+- 📡 Network troubleshooting and connectivity.
+- 🏗️ Network infrastructure and communication.
+- 🐧 Linux-based networking environments.
+- 💻 Command-line tools and system administration.
+- ⚡ ISP technologies, bandwidth and network services.
+- 🔗 Infrastructure requirements for web applications.
+
+---
+
+# 🔐 LINUX & CYBERSECURITY
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=kali,ubuntu,debian,linux,bash](https://skillicons.dev/icons?i=kali,ubuntu,debian,linux,bash)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94](https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge\&logo=kalilinux\&logoColor=557C94)"/>
+\<img src="[https://img.shields.io/badge/PENETRATION_TESTING-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/PENETRATION_TESTING-111111?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)"/>
+\<img src="[https://img.shields.io/badge/NETWORK_SECURITY-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7](https://img.shields.io/badge/NETWORK_SECURITY-111111?style=for-the-badge\&logo=wireshark\&logoColor=1679A7)"/>
+\<img src="[https://img.shields.io/badge/LINUX_SYSTEMS-111111?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/LINUX_SYSTEMS-111111?style=for-the-badge\&logo=linux\&logoColor=FCC624)"/>
+
+\</div>
+
+### 🔎 Security Research Interests
+
+| 🔐 Security Domain     | Focus                             |
+| :--------------------- | :-------------------------------- |
+| Ethical Hacking        | Authorized penetration testing    |
+| Linux Security         | Linux-based security environments |
+| Network Security       | Network security concepts         |
+| Vulnerability Research | Understanding vulnerabilities     |
+| Defensive Security     | Security and resilience           |
+| Security Labs          | Controlled testing environments   |
+
+---
+
+# 📈 ALGORITHMIC TRADING & FINANCIAL TECHNOLOGY
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge&logoColor=white](https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/METATRADER_5-0078D4?style=for-the-badge&logoColor=white](https://img.shields.io/badge/METATRADER_5-0078D4?style=for-the-badge\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/PRICE_ACTION-111111?style=flat-square](https://img.shields.io/badge/PRICE_ACTION-111111?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/MARKET_STRUCTURE-111111?style=flat-square](https://img.shields.io/badge/MARKET_STRUCTURE-111111?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/ALGORITHMIC_TRADING-111111?style=flat-square](https://img.shields.io/badge/ALGORITHMIC_TRADING-111111?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/QUANTITATIVE_ANALYSIS-111111?style=flat-square](https://img.shields.io/badge/QUANTITATIVE_ANALYSIS-111111?style=flat-square)"/>
+
+\</div>
+
+### 📊 Trading Concepts
+
+| Concept                 | Description                   |
+| :---------------------- | :---------------------------- |
+| 📈 BOS                  | Break of Structure            |
+| 🔄 CHoCH                | Change of Character           |
+| 💧 Liquidity            | Liquidity concepts            |
+| 🟪 FVG                  | Fair Value Gaps               |
+| 📉 Support & Resistance | Market analysis               |
+| 🤖 MQL5                 | Automated trading             |
+| 🧠 Strategy Development | Systematic trading strategies |
+| 📊 Data Analysis        | Data-driven market research   |
+
+**Goal:** Deepening my understanding of systematic trading and how software can research, evaluate and implement trading strategies.
+
+---
+
+# 🚀 PROJECTS & ENGINEERING INTERESTS
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td align="center" width="33%">
+
+### 🌍
+
+**FULL-STACK**
+
+Frontend • Backend • APIs • Databases
+
+\</td>
+\<td align="center" width="33%">
+
+### 🎨
+
+**FRONTEND**
+
+Responsive Interfaces • Interactive UI
+
+\</td>
+\<td align="center" width="33%">
+
+### ⚙️
+
+**BACKEND**
+
+APIs • Business Logic • Authentication
+
+\</td>
+\</tr>
+
+\<tr>
+\<td align="center">
+
+### 🏗️
+
+**SYSTEM ARCHITECTURE**
+
+Design • Data Flow • Maintainability
+
+\</td>
+\<td align="center">
+
+### 🛍️
+
+**E-COMMERCE**
+
+Online Stores • Orders • Checkout
+
+\</td>
+\<td align="center">
+
+### 💳
+
+**PAYMENT SYSTEMS**
+
+Gateways • Transactions • Webhooks
+
+\</td>
+\</tr>
+
+\<tr>
+\<td align="center">
+
+### 🗄️
+
+**DATABASE SYSTEMS**
+
+PostgreSQL • Convex • Data Modeling
+
+\</td>
+\<td align="center">
+
+### 🌐
+
+**NETWORKING**
+
+Infrastructure • Connectivity
+
+\</td>
+\<td align="center">
+
+### 🐧
+
+**LINUX ENGINEERING**
+
+Systems • CLI • Automation
+
+\</td>
+\</tr>
+
+\<tr>
+\<td align="center">
+
+### 🔐
+
+**CYBERSECURITY**
+
+Research • Ethical Hacking
+
+\</td>
+\<td align="center">
+
+### 📊
+
+**ALGORITHMIC TRADING**
+
+MQL5 • Strategies • Analysis
+
+\</td>
+\<td align="center">
+
+### 🧠
+
+**EXPERIMENTAL ENGINEERING**
+
+Innovation • Research • Solutions
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
 
 ### 🛍️ Real-World Application Development
 
-I'm particularly interested in turning business requirements into functional software.
+I enjoy transforming business requirements into functional software.
 
-This includes building e-commerce experiences, integrating payment providers, implementing order workflows, connecting frontend applications to backend services, and designing the data flows that support business operations.
+\<div align="center">
 
-I enjoy working across the stack to understand how an application functions as a complete system rather than treating individual components in isolation.
+\<img src="[https://img.shields.io/badge/E--COMMERCE-181717?style=for-the-badge&logo=shopify&logoColor=96BF48](https://img.shields.io/badge/E--COMMERCE-181717?style=for-the-badge\&logo=shopify\&logoColor=96BF48)"/>
+\<img src="[https://img.shields.io/badge/PAYMENT_INTEGRATION-181717?style=for-the-badge&logo=stripe&logoColor=635BFF](https://img.shields.io/badge/PAYMENT_INTEGRATION-181717?style=for-the-badge\&logo=stripe\&logoColor=635BFF)"/>
+\<img src="[https://img.shields.io/badge/ORDER_MANAGEMENT-181717?style=for-the-badge](https://img.shields.io/badge/ORDER_MANAGEMENT-181717?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/API_INTEGRATION-181717?style=for-the-badge](https://img.shields.io/badge/API_INTEGRATION-181717?style=for-the-badge)"/>
 
----
+\</div>
 
-## 🧰 Tools & Development Environment
-
-<p align="center">
-  <a href="https://git-scm.com/" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git"/>
-  </a>
-  <a href="https://github.com/" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
-  </a>
-  <a href="https://code.visualstudio.com/" title="Visual Studio Code">
-    <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code"/>
-  </a>
-  <a href="https://www.linux.org/" title="Linux">
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" title="Bash">
-    <img src="https://skillicons.dev/icons?i=bash" alt="Bash"/>
-  </a>
-  <a href="https://www.docker.com/" title="Docker">
-    <img src="https://skillicons.dev/icons?i=docker" alt="Docker"/>
-  </a>
-  <a href="https://www.npmjs.com/" title="npm">
-    <img src="https://skillicons.dev/icons?i=npm" alt="npm"/>
-  </a>
-  <a href="https://www.postman.com/" title="Postman">
-    <img src="https://skillicons.dev/icons?i=postman" alt="Postman"/>
-  </a>
-</p>
-
-Tools and environments I use or explore include:
-
-* **[Visual Studio Code](https://code.visualstudio.com/)** — Development and debugging.
-* **[Git & GitHub](https://github.com/)** — Version control and project collaboration.
-* **[Linux](https://www.linux.org/)** — Command-line workflows and system exploration.
-* **[Kali Linux](https://www.kali.org/)** — Security research and authorized testing.
-* **[Ubuntu](https://ubuntu.com/)** — Linux development and experimentation.
-* **[Termux](https://termux.dev/)** — Mobile Linux environments and command-line tools.
-* **[npm](https://www.npmjs.com/)** — JavaScript package management.
-* **[Postman](https://www.postman.com/)** — API development and testing.
-* **[Docker](https://www.docker.com/)** — Containerization and reproducible development environments.
+- 🛒 Building e-commerce experiences.
+- 💳 Integrating payment providers.
+- 📦 Implementing order workflows.
+- 🔗 Connecting frontend applications to backend services.
+- 🗄️ Designing application data flows.
+- 🏗️ Engineering complete business systems.
 
 ---
 
-## 📚 Continuous Learning
+# 🧰 TOOLS & DEVELOPMENT ENVIRONMENT
 
-Technology never stands still, and neither should an engineer.
+\<div align="center">
 
-I'm continuously exploring ways to improve my skills and expand my understanding of software engineering and infrastructure.
+### 💻 Development
 
-My ongoing areas of interest include:
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github,npm,postman](https://skillicons.dev/icons?i=vscode,git,github,npm,postman)" />
 
-* Advanced TypeScript and JavaScript.
-* Modern React development and application architecture.
-* Node.js backend engineering.
-* Laravel application development.
-* PostgreSQL and database design.
-* Convex and reactive application backends.
-* Full-stack application security.
-* Cloud deployment and infrastructure.
-* Networking and system administration.
-* MQL5 and algorithmic trading.
-* Automation, experimentation, and technical research.
+\<br/>\<br/>
 
-I value practical experience, experimentation, documentation, and the ability to understand complex concepts from first principles.
+### 🐧 Operating Systems
+
+\<img src="[https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,bash](https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,bash)" />
+
+\<br/>\<br/>
+
+### 🐳 Infrastructure & Containerization
+
+\<img src="[https://skillicons.dev/icons?i=docker,cloudflare,githubactions](https://skillicons.dev/icons?i=docker,cloudflare,githubactions)" />
+
+\</div>
+
+| Tool                  | Usage                                            |
+| :-------------------- | :----------------------------------------------- |
+| 💻 Visual Studio Code | Development and debugging                        |
+| 🔗 Git & GitHub       | Version control and collaboration                |
+| 🐧 Linux              | Command-line workflows and system exploration    |
+| 🔐 Kali Linux         | Security research and authorized testing         |
+| 🟠 Ubuntu             | Linux development and experimentation            |
+| 📱 Termux             | Mobile Linux environments and command-line tools |
+| 📦 npm                | JavaScript package management                    |
+| 🔬 Postman            | API development and testing                      |
+| 🐳 Docker             | Containerization and reproducible environments   |
 
 ---
 
-## 🧠 Beyond Engineering
+# 📚 CONTINUOUS LEARNING
+
+\<div align="center">
+
+| 📚 LEARNING DOMAIN      | 🔬 FOCUS                      |
+| :---------------------- | :---------------------------- |
+| JavaScript & TypeScript | Advanced programming          |
+| React                   | Modern frontend architecture  |
+| Node.js                 | Backend engineering           |
+| Laravel                 | Application development       |
+| PostgreSQL              | Database design               |
+| Convex                  | Reactive application backends |
+| Application Security    | Full-stack security           |
+| Cloud Infrastructure    | Deployment and infrastructure |
+| Networking              | Systems and administration    |
+| MQL5                    | Algorithmic trading           |
+| Automation              | Experimentation and research  |
+
+\</div>
+
+**My learning philosophy:**
+
+`PRACTICE` → `EXPERIMENT` → `UNDERSTAND` → `IMPROVE` → `INNOVATE`
+
+I value practical experience, experimentation, documentation, and understanding complex concepts from first principles.
+
+---
+
+# 🧠 BEYOND ENGINEERING
 
 My curiosity extends beyond software and infrastructure.
 
-I'm interested in understanding complex systems, exploring scientific concepts, studying financial markets, and investigating ideas that connect different fields of knowledge.
+\<div align="center">
 
-Outside my engineering work, I enjoy:
+| 📖 RESEARCH & KNOWLEDGE | 🎵 MUSIC & CREATIVITY |
+| :---------------------: | :-------------------: |
+|         Reading         |   Listening to Music  |
+|         Writing         |       DJ Mixing       |
+|   Scientific Concepts   |   Music Exploration   |
 
-* 📖 Reading, writing, and researching new ideas.
-* 🎵 Listening to music and experimenting with DJ mixing.
-* 🧬 Exploring scientific concepts and complex systems.
-* 📈 Studying financial markets and trading strategies.
-* 💡 Thinking about inventions, innovation, and future technologies.
-* 🔬 Experimenting with ideas and learning through practical exploration.
+|  🧬 SCIENCE & SYSTEMS  |    💡 INNOVATION    |
+| :--------------------: | :-----------------: |
+|     Complex Systems    |      Inventions     |
+| Scientific Exploration | Future Technologies |
+|        Research        |   Experimentation   |
 
-I believe curiosity is one of the most valuable tools an engineer can develop.
+| 📈 FINANCIAL MARKETS |   🔬 EXPERIMENTATION  |
+| :------------------: | :-------------------: |
+|    Market Analysis   |     Testing Ideas     |
+|  Trading Strategies  | Technical Exploration |
 
----
+\</div>
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Andydennyz">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Andydennyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Andy Dennis's GitHub statistics"/>
-</a>
-
-<a href="https://github.com/Andydennyz">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Andydennyz">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</a>
-
-</div>
+> **Curiosity is one of the most valuable tools an engineer can develop.**
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+# 📊 GITHUB STATISTICS
 
-I'm always interested in connecting with developers, software engineers, system architects, network engineers, cybersecurity enthusiasts, and people who enjoy solving challenging technical problems.
+\<div align="center">
 
-I'm open to meaningful collaborations, interesting engineering challenges, knowledge sharing, and opportunities to build useful technology.
+\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Andydennyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Andydennyz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="Andy Dennis's GitHub statistics"/>
+\</a>
 
-Whether it's a web application, a backend system, a networking challenge, an infrastructure project, or an experiment involving automation, I'm always interested in exploring what's possible.
+\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages"/>
+\</a>
 
-<div align="center">
+\<br/>\<br/>
 
-<a href="https://github.com/Andydennyz">
-  <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects"/>
-</a>
+\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
+\</a>
 
-<br/><br/>
+\</div>
 
-### ⚡ Think Critically. Architect Thoughtfully. Build Relentlessly.
+---
+
+# 🤝 LET'S CONNECT & COLLABORATE
+
+\<div align="center">
+
+### 💡 Open to Collaboration
+
+Developers • Software Engineers • System Architects • Network Engineers • Cybersecurity Enthusiasts
+
+\<br/>
+
+I'm interested in:
+
+\<img src="[https://img.shields.io/badge/Engineering_Collaboration-181717?style=for-the-badge](https://img.shields.io/badge/Engineering_Collaboration-181717?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Interesting_Technical_Challenges-181717?style=for-the-badge](https://img.shields.io/badge/Interesting_Technical_Challenges-181717?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Knowledge_Sharing-181717?style=for-the-badge](https://img.shields.io/badge/Knowledge_Sharing-181717?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Building_Technology-181717?style=for-the-badge](https://img.shields.io/badge/Building_Technology-181717?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/Andydennyz?tab=repositories](https://github.com/Andydennyz?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
+\<img src="[https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+\<br/>\<br/>
+
+### ⚡ THINK CRITICALLY. ARCHITECT THOUGHTFULLY. BUILD RELENTLESSLY.
 
 **The best solutions begin with curiosity and grow through experimentation.**
 
 *Still learning. Still building. Always exploring.*
 
-</div>
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,50:203a43,100:0f2027\&height=120\&section=footer)" width="100%"/>
+
+\</div>
