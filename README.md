@@ -1,47 +1,47 @@
-\<!--   ANDY DENNIS — VISUAL GITHUB PROFILE   GitHub: Andydennyz -->
+<!--   ANDY DENNIS — VISUAL GITHUB PROFILE   GitHub: Andydennyz -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=ANDY%20DENNIS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Systems%20%7C%20Building%20Software%20%7C%20Exploring%20Technology&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=ANDY%20DENNIS\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Engineering%20Systems%20%7C%20Building%20Software%20%7C%20Exploring%20Technology\&descAlignY=60\&descSize=15)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=ANDY%20DENNIS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Systems%20%7C%20Building%20Software%20%7C%20Exploring%20Technology&descAlignY=60&descSize=15" width="100%"/>
 
 ### 👋 Full-Stack Developer | System Architect | Network Engineer | Cybersecurity Enthusiast
 
 **Architecting systems. Building software. Connecting technology. Exploring what's possible.**
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
-\<img src="[https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)">
-\<img src="[https://img.shields.io/badge/TypeScript-Expertise-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Expertise-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/>
-\</a>
-\<a href="[https://react.dev/](https://react.dev/)">
-\<img src="[https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)"/>
-\</a>
-\<a href="[https://nodejs.org/](https://nodejs.org/)">
-\<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.docker.com/](https://www.docker.com/)">
-\<img src="[https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linux.org/](https://www.linux.org/)">
-\<img src="[https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
-\</a>
+<a href="https://github.com/Andydennyz">
+<img src="https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.typescriptlang.org/">
+<img src="https://img.shields.io/badge/TypeScript-Expertise-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</a>
+<a href="https://react.dev/">
+<img src="https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+</a>
+<a href="https://nodejs.org/">
+<img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+</a>
+<a href="https://www.docker.com/">
+<img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</a>
+<a href="https://www.linux.org/">
+<img src="https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Andydennyz&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Andydennyz\&label=PROFILE%20VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Andydennyz&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile views"/>
 
-\</div>
+</div>
 
 ---
 
 # 🧑‍💻 ABOUT ME
 
-\<table>
-\<tr>
-\<td width="60%" valign="top">
+<table>
+<tr>
+<td width="60%" valign="top">
 
 ### 🧠 Who Am I?
 
@@ -53,22 +53,22 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 > Engineering isn't just about making things work. It's about understanding how systems interact and building solutions that can evolve.
 
-\</td>
-\<td width="40%" align="center" valign="middle">
+</td>
+<td width="40%" align="center" valign="middle">
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,laravel,postgres,docker,linux,git&perline=4](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,laravel,postgres,docker,linux,git\&perline=4)" width="100%"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,laravel,postgres,docker,linux,git&perline=4" width="100%"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **THINK • DESIGN • ENGINEER • INNOVATE**
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ## 🎯 WHAT I DO
 
-\<div align="center">
+<div align="center">
 
 | 💻 SOFTWARE ENGINEERING |  🏗️ SYSTEM ARCHITECTURE |
 | :---------------------: | :----------------------: |
@@ -98,7 +98,7 @@ I enjoy transforming ideas into functional, scalable solutions.
 |      Problem Solving     |    System Exploration    |
 |        Innovation        |        Automation        |
 
-\</div>
+</div>
 
 ---
 
@@ -106,51 +106,51 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 ### 🎨 Frontend Engineering
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,vite)" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/Responsive_Design-333333?style=flat-square&logo=css3&logoColor=1572B6](https://img.shields.io/badge/Responsive_Design-333333?style=flat-square\&logo=css3\&logoColor=1572B6)"/>
-\<img src="[https://img.shields.io/badge/Component_Architecture-333333?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Component_Architecture-333333?style=flat-square\&logo=react\&logoColor=61DAFB)"/>
-\<img src="[https://img.shields.io/badge/Interactive_UI-333333?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/Interactive_UI-333333?style=flat-square\&logo=javascript\&logoColor=F7DF1E)"/>
+<img src="https://img.shields.io/badge/Responsive_Design-333333?style=flat-square&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/Component_Architecture-333333?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Interactive_UI-333333?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
 
-\</div>
+</div>
 
 ### ⚙️ Backend Engineering
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,php,laravel](https://skillicons.dev/icons?i=nodejs,express,php,laravel)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/REST_APIs-333333?style=flat-square&logo=fastapi&logoColor=009688](https://img.shields.io/badge/REST_APIs-333333?style=flat-square\&logo=fastapi\&logoColor=009688)"/>
-\<img src="[https://img.shields.io/badge/Authentication-333333?style=flat-square&logo=auth0&logoColor=EB5424](https://img.shields.io/badge/Authentication-333333?style=flat-square\&logo=auth0\&logoColor=EB5424)"/>
-\<img src="[https://img.shields.io/badge/Webhooks-333333?style=flat-square&logo=webhooks&logoColor=white](https://img.shields.io/badge/Webhooks-333333?style=flat-square\&logo=webhooks\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Backend_Architecture-333333?style=flat-square&logo=serverless&logoColor=white](https://img.shields.io/badge/Backend_Architecture-333333?style=flat-square\&logo=serverless\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/REST_APIs-333333?style=flat-square&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/Authentication-333333?style=flat-square&logo=auth0&logoColor=EB5424"/>
+<img src="https://img.shields.io/badge/Webhooks-333333?style=flat-square&logo=webhooks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Backend_Architecture-333333?style=flat-square&logo=serverless&logoColor=white"/>
 
-\</div>
+</div>
 
 ### 🗄️ Databases & Backend Platforms
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=postgres,supabase,firebase](https://skillicons.dev/icons?i=postgres,supabase,firebase)" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,firebase" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/Convex-EE342F?style=flat-square&logoColor=white](https://img.shields.io/badge/Convex-EE342F?style=flat-square\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Relational_Databases-336791?style=flat-square](https://img.shields.io/badge/Relational_Databases-336791?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Data_Modeling-333333?style=flat-square](https://img.shields.io/badge/Data_Modeling-333333?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Backend_as_a_Service-333333?style=flat-square](https://img.shields.io/badge/Backend_as_a_Service-333333?style=flat-square)"/>
+<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Relational_Databases-336791?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Modeling-333333?style=flat-square"/>
+<img src="https://img.shields.io/badge/Backend_as_a_Service-333333?style=flat-square"/>
 
-\</div>
+</div>
 
 ### 🏗️ System Architecture & Engineering
 
-\<div align="center">
+<div align="center">
 
 |     🏛️ ARCHITECTURE    |         🔄 INTEGRATION         |
 | :---------------------: | :----------------------------: |
@@ -166,24 +166,24 @@ I enjoy transforming ideas into functional, scalable solutions.
 |     Authentication     |    Deployment Workflows   |
 |      Authorization     | Environment Configuration |
 
-\</div>
+</div>
 
 ---
 
 # 🌐 NETWORKING & INFRASTRUCTURE
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode](https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode)" />
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,git,github,vscode" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/Internet_Installation-0A66C2?style=for-the-badge&logo=internetexplorer&logoColor=white](https://img.shields.io/badge/Internet_Installation-0A66C2?style=for-the-badge\&logo=internetexplorer\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Network_Configuration-333333?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Network_Configuration-333333?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Connectivity-333333?style=for-the-badge&logo=cloudflare&logoColor=F38020](https://img.shields.io/badge/Connectivity-333333?style=for-the-badge\&logo=cloudflare\&logoColor=F38020)"/>
-\<img src="[https://img.shields.io/badge/Infrastructure-333333?style=for-the-badge&logo=serverfault&logoColor=white](https://img.shields.io/badge/Infrastructure-333333?style=for-the-badge\&logo=serverfault\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/Internet_Installation-0A66C2?style=for-the-badge&logo=internetexplorer&logoColor=white"/>
+<img src="https://img.shields.io/badge/Network_Configuration-333333?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Connectivity-333333?style=for-the-badge&logo=cloudflare&logoColor=F38020"/>
+<img src="https://img.shields.io/badge/Infrastructure-333333?style=for-the-badge&logo=serverfault&logoColor=white"/>
 
-\</div>
+</div>
 
 ### Areas of Interest
 
@@ -199,18 +199,18 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 # 🔐 LINUX & CYBERSECURITY
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=kali,ubuntu,debian,linux,bash](https://skillicons.dev/icons?i=kali,ubuntu,debian,linux,bash)" />
+<img src="https://skillicons.dev/icons?i=kali,ubuntu,debian,linux,bash" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94](https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge\&logo=kalilinux\&logoColor=557C94)"/>
-\<img src="[https://img.shields.io/badge/PENETRATION_TESTING-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/PENETRATION_TESTING-111111?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)"/>
-\<img src="[https://img.shields.io/badge/NETWORK_SECURITY-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7](https://img.shields.io/badge/NETWORK_SECURITY-111111?style=for-the-badge\&logo=wireshark\&logoColor=1679A7)"/>
-\<img src="[https://img.shields.io/badge/LINUX_SYSTEMS-111111?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/LINUX_SYSTEMS-111111?style=for-the-badge\&logo=linux\&logoColor=FCC624)"/>
+<img src="https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94"/>
+<img src="https://img.shields.io/badge/PENETRATION_TESTING-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
+<img src="https://img.shields.io/badge/NETWORK_SECURITY-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
+<img src="https://img.shields.io/badge/LINUX_SYSTEMS-111111?style=for-the-badge&logo=linux&logoColor=FCC624"/>
 
-\</div>
+</div>
 
 ### 🔎 Security Research Interests
 
@@ -227,19 +227,19 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 # 📈 ALGORITHMIC TRADING & FINANCIAL TECHNOLOGY
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge&logoColor=white](https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/METATRADER_5-0078D4?style=for-the-badge&logoColor=white](https://img.shields.io/badge/METATRADER_5-0078D4?style=for-the-badge\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/MQL5-0078D4?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/METATRADER_5-0078D4?style=for-the-badge&logoColor=white"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/PRICE_ACTION-111111?style=flat-square](https://img.shields.io/badge/PRICE_ACTION-111111?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/MARKET_STRUCTURE-111111?style=flat-square](https://img.shields.io/badge/MARKET_STRUCTURE-111111?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/ALGORITHMIC_TRADING-111111?style=flat-square](https://img.shields.io/badge/ALGORITHMIC_TRADING-111111?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/QUANTITATIVE_ANALYSIS-111111?style=flat-square](https://img.shields.io/badge/QUANTITATIVE_ANALYSIS-111111?style=flat-square)"/>
+<img src="https://img.shields.io/badge/PRICE_ACTION-111111?style=flat-square"/>
+<img src="https://img.shields.io/badge/MARKET_STRUCTURE-111111?style=flat-square"/>
+<img src="https://img.shields.io/badge/ALGORITHMIC_TRADING-111111?style=flat-square"/>
+<img src="https://img.shields.io/badge/QUANTITATIVE_ANALYSIS-111111?style=flat-square"/>
 
-\</div>
+</div>
 
 ### 📊 Trading Concepts
 
@@ -260,11 +260,11 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 # 🚀 PROJECTS & ENGINEERING INTERESTS
 
-\<div align="center">
+<div align="center">
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
+<table>
+<tr>
+<td align="center" width="33%">
 
 ### 🌍
 
@@ -272,8 +272,8 @@ I enjoy transforming ideas into functional, scalable solutions.
 
 Frontend • Backend • APIs • Databases
 
-\</td>
-\<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
 
 ### 🎨
 
@@ -281,8 +281,8 @@ Frontend • Backend • APIs • Databases
 
 Responsive Interfaces • Interactive UI
 
-\</td>
-\<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
 
 ### ⚙️
 
@@ -290,11 +290,11 @@ Responsive Interfaces • Interactive UI
 
 APIs • Business Logic • Authentication
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td align="center">
+<tr>
+<td align="center">
 
 ### 🏗️
 
@@ -302,8 +302,8 @@ APIs • Business Logic • Authentication
 
 Design • Data Flow • Maintainability
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 🛍️
 
@@ -311,8 +311,8 @@ Design • Data Flow • Maintainability
 
 Online Stores • Orders • Checkout
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 💳
 
@@ -320,11 +320,11 @@ Online Stores • Orders • Checkout
 
 Gateways • Transactions • Webhooks
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td align="center">
+<tr>
+<td align="center">
 
 ### 🗄️
 
@@ -332,8 +332,8 @@ Gateways • Transactions • Webhooks
 
 PostgreSQL • Convex • Data Modeling
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 🌐
 
@@ -341,8 +341,8 @@ PostgreSQL • Convex • Data Modeling
 
 Infrastructure • Connectivity
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 🐧
 
@@ -350,11 +350,11 @@ Infrastructure • Connectivity
 
 Systems • CLI • Automation
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td align="center">
+<tr>
+<td align="center">
 
 ### 🔐
 
@@ -362,8 +362,8 @@ Systems • CLI • Automation
 
 Research • Ethical Hacking
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 📊
 
@@ -371,8 +371,8 @@ Research • Ethical Hacking
 
 MQL5 • Strategies • Analysis
 
-\</td>
-\<td align="center">
+</td>
+<td align="center">
 
 ### 🧠
 
@@ -380,24 +380,24 @@ MQL5 • Strategies • Analysis
 
 Innovation • Research • Solutions
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\</div>
+</div>
 
 ### 🛍️ Real-World Application Development
 
 I enjoy transforming business requirements into functional software.
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/E--COMMERCE-181717?style=for-the-badge&logo=shopify&logoColor=96BF48](https://img.shields.io/badge/E--COMMERCE-181717?style=for-the-badge\&logo=shopify\&logoColor=96BF48)"/>
-\<img src="[https://img.shields.io/badge/PAYMENT_INTEGRATION-181717?style=for-the-badge&logo=stripe&logoColor=635BFF](https://img.shields.io/badge/PAYMENT_INTEGRATION-181717?style=for-the-badge\&logo=stripe\&logoColor=635BFF)"/>
-\<img src="[https://img.shields.io/badge/ORDER_MANAGEMENT-181717?style=for-the-badge](https://img.shields.io/badge/ORDER_MANAGEMENT-181717?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/API_INTEGRATION-181717?style=for-the-badge](https://img.shields.io/badge/API_INTEGRATION-181717?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/E--COMMERCE-181717?style=for-the-badge&logo=shopify&logoColor=96BF48"/>
+<img src="https://img.shields.io/badge/PAYMENT_INTEGRATION-181717?style=for-the-badge&logo=stripe&logoColor=635BFF"/>
+<img src="https://img.shields.io/badge/ORDER_MANAGEMENT-181717?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_INTEGRATION-181717?style=for-the-badge"/>
 
-\</div>
+</div>
 
 - 🛒 Building e-commerce experiences.
 - 💳 Integrating payment providers.
@@ -410,25 +410,25 @@ I enjoy transforming business requirements into functional software.
 
 # 🧰 TOOLS & DEVELOPMENT ENVIRONMENT
 
-\<div align="center">
+<div align="center">
 
 ### 💻 Development
 
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github,npm,postman](https://skillicons.dev/icons?i=vscode,git,github,npm,postman)" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,npm,postman" />
 
-\<br/>\<br/>
+<br/><br/>
 
 ### 🐧 Operating Systems
 
-\<img src="[https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,bash](https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,bash)" />
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,bash" />
 
-\<br/>\<br/>
+<br/><br/>
 
 ### 🐳 Infrastructure & Containerization
 
-\<img src="[https://skillicons.dev/icons?i=docker,cloudflare,githubactions](https://skillicons.dev/icons?i=docker,cloudflare,githubactions)" />
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,githubactions" />
 
-\</div>
+</div>
 
 | Tool                  | Usage                                            |
 | :-------------------- | :----------------------------------------------- |
@@ -446,7 +446,7 @@ I enjoy transforming business requirements into functional software.
 
 # 📚 CONTINUOUS LEARNING
 
-\<div align="center">
+<div align="center">
 
 | 📚 LEARNING DOMAIN      | 🔬 FOCUS                      |
 | :---------------------- | :---------------------------- |
@@ -462,7 +462,7 @@ I enjoy transforming business requirements into functional software.
 | MQL5                    | Algorithmic trading           |
 | Automation              | Experimentation and research  |
 
-\</div>
+</div>
 
 **My learning philosophy:**
 
@@ -476,7 +476,7 @@ I value practical experience, experimentation, documentation, and understanding 
 
 My curiosity extends beyond software and infrastructure.
 
-\<div align="center">
+<div align="center">
 
 | 📖 RESEARCH & KNOWLEDGE | 🎵 MUSIC & CREATIVITY |
 | :---------------------: | :-------------------: |
@@ -495,7 +495,7 @@ My curiosity extends beyond software and infrastructure.
 |    Market Analysis   |     Testing Ideas     |
 |  Trading Strategies  | Technical Exploration |
 
-\</div>
+</div>
 
 > **Curiosity is one of the most valuable tools an engineer can develop.**
 
@@ -503,56 +503,56 @@ My curiosity extends beyond software and infrastructure.
 
 # 📊 GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Andydennyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Andydennyz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="Andy Dennis's GitHub statistics"/>
-\</a>
+<a href="https://github.com/Andydennyz">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Andydennyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Andy Dennis's GitHub statistics"/>
+</a>
 
-\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages"/>
-\</a>
+<a href="https://github.com/Andydennyz">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
-\</a>
+<a href="https://github.com/Andydennyz">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
 # 🤝 LET'S CONNECT & COLLABORATE
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Open to Collaboration
 
 Developers • Software Engineers • System Architects • Network Engineers • Cybersecurity Enthusiasts
 
-\<br/>
+<br/>
 
 I'm interested in:
 
-\<img src="[https://img.shields.io/badge/Engineering_Collaboration-181717?style=for-the-badge](https://img.shields.io/badge/Engineering_Collaboration-181717?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Interesting_Technical_Challenges-181717?style=for-the-badge](https://img.shields.io/badge/Interesting_Technical_Challenges-181717?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Knowledge_Sharing-181717?style=for-the-badge](https://img.shields.io/badge/Knowledge_Sharing-181717?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Building_Technology-181717?style=for-the-badge](https://img.shields.io/badge/Building_Technology-181717?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/Engineering_Collaboration-181717?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Interesting_Technical_Challenges-181717?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Knowledge_Sharing-181717?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Building_Technology-181717?style=for-the-badge"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Andydennyz?tab=repositories](https://github.com/Andydennyz?tab=repositories)">
-\<img src="[https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Andydennyz?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Andydennyz](https://github.com/Andydennyz)">
-\<img src="[https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<a href="https://github.com/Andydennyz">
+<img src="https://img.shields.io/badge/GitHub-Andydennyz-181717?style=for-the-badge&logo=github"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 ### ⚡ THINK CRITICALLY. ARCHITECT THOUGHTFULLY. BUILD RELENTLESSLY.
 
@@ -560,8 +560,8 @@ I'm interested in:
 
 *Still learning. Still building. Always exploring.*
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,50:203a43,100:0f2027\&height=120\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
-\</div>
+</div>
