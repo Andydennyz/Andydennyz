@@ -377,7 +377,7 @@ I believe curiosity is one of the most valuable tools an engineer can develop.
 
 <div align="center">
 
-<a href="https://github.com/andydennis">
+<a href="https://github.com/Andydennyz">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=andydennis&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Andy Dennis's GitHub statistics"/>
 </a>
 
