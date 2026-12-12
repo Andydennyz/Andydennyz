@@ -1,6 +1,6 @@
 <!--
   ANDY DENNIS — GITHUB PROFILE README
-  GitHub: andydennis
+  GitHub: Andydennyz
 -->
 
 <div align="center">
@@ -12,7 +12,7 @@
 **Architecting systems. Building software. Connecting technology. Exploring what's possible.**
 
 <p>
-  <a href="https://github.com/andydennis">
+  <a href="https://github.com/Andydennyz">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.typescriptlang.org/">
@@ -378,17 +378,17 @@ I believe curiosity is one of the most valuable tools an engineer can develop.
 <div align="center">
 
 <a href="https://github.com/Andydennyz">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=andydennis&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Andy Dennis's GitHub statistics"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Andydennyz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Andy Dennis's GitHub statistics"/>
 </a>
 
-<a href="https://github.com/andydennis">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andydennis&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+<a href="https://github.com/Andydennyz">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andydennyz&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/andydennis">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=andydennis&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<a href="https://github.com/Andydennyz">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Andydennyz&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </a>
 
 </div>
@@ -405,7 +405,7 @@ Whether it's a web application, a backend system, a networking challenge, an inf
 
 <div align="center">
 
-<a href="https://github.com/andydennis">
+<a href="https://github.com/Andydennyz">
   <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects"/>
 </a>
 
